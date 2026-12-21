@@ -1,6 +1,6 @@
 # Teams must exist with access to this repo first (master repo: docs/06-security-compliance/access-control.md).
 # Ruleset 'require approval of the most recent push' stops authors approving their own change.
-*  @MangeFinance-ai/dts-platform @MangeFinance-ai/dts-core
+*  @MangeFinance-ai/dts-platform @MangeFinance-ai/dts-core @janaradhanvenkat @HaviSharma
 /contracts/  @MangeFinance-ai/dts-core
 /supabase/  @MangeFinance-ai/dts-core
 /.github/  @MangeFinance-ai/dts-core
